@@ -1,0 +1,21 @@
+{
+  "name": "deepwave",
+  "displayName": "DeepWave",
+  "description": "A clean, minimalist blue theme designed for focus and flow. DeepWave blends soft contrasts with deep ocean tones, creating a coding environment that feels modern, calm, and immersive",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "NelsonDJCR",
+        "uiTheme": "vs-dark",
+        "path": "./themes/NelsonDJCR-color-theme.json"
+      }
+    ]
+  }
+}
